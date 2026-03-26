@@ -20,3 +20,9 @@ factorial = 1
 for i in range(1, n + 1):
     factorial *= i
 print("Factorial:", factorial)
+
+print("Fibonacci:")
+a, b = 0, 1
+for i in range(10):
+    print(a, end=" ")
+    a, b = b, a + b
