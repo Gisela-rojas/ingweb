@@ -1,15 +1,22 @@
-a = int(input("Ingrese número 1: "))
-b = int(input("Ingrese número 2: "))
-n = int(input("Ingrese número factorial: "))
+print("=== PROGRAMA DE OPERACIONES ===")
 
-print("Multiplicación:", a*b)
+# Entrada de datos
+a = int(input("Ingrese numero 1: "))
+b = int(input("Ingrese numero 2: "))
+n = int(input("Ingrese numero factorial: "))
 
+# Multiplicación
+multiplicacion = a * b
+print("Multiplicacion:", multiplicacion)
+
+# Suma de cuadrados (1 a 5)
 suma = 0
-for i in range(1,6):
-    suma += i*i
-print("Suma cuadrados:", suma)
+for i in range(1, 6):
+    suma += i * i
+print("Suma de cuadrados (1-5):", suma)
 
-fact = 1
-for i in range(1,n+1):
-    fact *= i
-print("Factorial:", fact)
+# Factorial
+factorial = 1
+for i in range(1, n + 1):
+    factorial *= i
+print("Factorial:", factorial)
