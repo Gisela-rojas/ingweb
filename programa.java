@@ -1,7 +1,19 @@
+import java.util.Scanner;
+
 public class Programa {
     public static void main(String[] args) {
-        int a=5,b=3;
-        System.out.println("Multiplicación: "+(a*b));
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Ingrese número 1: ");
+        int a = sc.nextInt();
+
+        System.out.print("Ingrese número 2: ");
+        int b = sc.nextInt();
+
+        System.out.print("Ingrese número factorial: ");
+        int n = sc.nextInt();
+
+        System.out.println("Multiplicación: " + (a*b));
 
         int suma=0;
         for(int i=1;i<=5;i++){
@@ -9,7 +21,7 @@ public class Programa {
         }
         System.out.println("Suma cuadrados: "+suma);
 
-        int n=5,fact=1;
+        int fact=1;
         for(int i=1;i<=n;i++){
             fact*=i;
         }

@@ -1,23 +1,40 @@
 <!DOCTYPE html>
 <html>
 <body>
+
 <h2>Operaciones</h2>
 
+Número 1: <input id="n1"><br>
+Número 2: <input id="n2"><br>
+Número factorial: <input id="n3"><br>
+
+<button onclick="calcular()">Calcular</button>
+
+<p id="resultado"></p>
+
 <script>
-let a=5,b=3;
-document.write("Multiplicación: "+(a*b)+"<br>");
+function calcular(){
+  let a = parseInt(document.getElementById("n1").value);
+  let b = parseInt(document.getElementById("n2").value);
+  let n = parseInt(document.getElementById("n3").value);
 
-let suma=0;
-for(let i=1;i<=5;i++){
-  suma+=i*i;
-}
-document.write("Suma cuadrados: "+suma+"<br>");
+  let mult = a*b;
 
-let n=5,fact=1;
-for(let i=1;i<=n;i++){
-  fact*=i;
+  let suma=0;
+  for(let i=1;i<=5;i++){
+    suma+=i*i;
+  }
+
+  let fact=1;
+  for(let i=1;i<=n;i++){
+    fact*=i;
+  }
+
+  document.getElementById("resultado").innerHTML =
+    "Multiplicación: "+mult+"<br>"+
+    "Suma cuadrados (1-5): "+suma+"<br>"+
+    "Factorial: "+fact;
 }
-document.write("Factorial: "+fact);
 </script>
 
 </body>
